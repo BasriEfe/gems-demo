@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="tr" data-tema="koyu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QR giriş ekranı · Gems Fitness</title>
+<meta name="theme-color" content="#0b0b0b">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" href="../../../static/favicon-32.png" type="image/png">
+<link rel="apple-touch-icon" href="../../../static/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Gems">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="../../../static/style.css">
+<script nonce="zXlH85EHP3mG6j4Mo19ZEA">try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t}catch(e){}</script>
+
+<link rel="stylesheet" href="../../../static/demo.css"></head>
+<body class="qr-govde"><div class="demo-bant">DEMO · Örnek veriler · Formlar bu sürümde kaydedilmez · <a href="../../../index.html">Rol değiştir</a></div>
+
+
+
+
+<main>
+  
+    
+  
+  
+<div class="qr-ekran">
+  <img class="qr-logo" src="../../../static/img/gems-logo.png" alt="Gem's Fitness logosu" width="140" height="140">
+  <h1>Giriş / Çıkış</h1>
+  <p>Telefonunun kamerasıyla ya da Gems uygulamasındaki <b>QR okut</b> düğmesiyle okut.</p>
+  <div class="qr-kutu" data-qr-kaynak="kod.json" data-kalan="kalan" aria-label="Giriş QR kodu">Yükleniyor…</div>
+  <div class="qr-alt">Kod <b id="kalan">30</b> sn sonra yenilenir</div>
+  <p class="tiny" style="margin-top:20px;color:#888">Bu sayfayı girişteki tablette açık bırakın. Ekran kararmasın diye cihazın uyku ayarını kapatın.</p>
+  <a class="btn sm mt" href="../index.html" style="background:#222;color:#ccc;border-color:#333">Panele dön</a>
+</div>
+
+</main>
+
+
+
+
+
+<div id="yukleniyor" class="yukleniyor" role="status" aria-live="polite">
+  <div class="yk-kutu">
+    <svg class="dambil" viewBox="0 0 120 80" aria-hidden="true"><g class="kaldir" fill="#ffd400"><rect x="10" y="26" width="12" height="28" rx="3"/><rect x="24" y="20" width="10" height="40" rx="3"/><rect x="86" y="20" width="10" height="40" rx="3"/><rect x="98" y="26" width="12" height="28" rx="3"/><rect x="34" y="36" width="52" height="8" rx="3" fill="#fff"/></g></svg>
+    <div class="yk-yazi">Yükleniyor<span class="nokta">.</span><span class="nokta">.</span><span class="nokta">.</span></div>
+  </div>
+</div>
+<dialog id="onay-kutu" class="onay-kutu"><form method="dialog" data-yukleme-yok><p></p><div class="row"><button class="btn" value="hayir">Vazgeç</button><button class="btn pri" value="evet">Evet</button></div></form></dialog>
+
+<script src="../../../static/app.js" nonce="zXlH85EHP3mG6j4Mo19ZEA"></script>
+
+<script src="../../../static/demo.js"></script></body>
+</html>

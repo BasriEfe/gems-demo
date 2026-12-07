@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" role="img" aria-label="Gems Fitness">
+  <g transform="translate(4,6)">
+    <polygon points="14,0 54,0 68,20 34,66 0,20" fill="#ffd400"/>
+    <polygon points="14,0 24,20 0,20" fill="#e6b800"/>
+    <polygon points="54,0 44,20 68,20" fill="#e6b800"/>
+    <polygon points="24,20 44,20 34,66" fill="#fff07a"/>
+    <polyline points="0,20 68,20" stroke="#0b0b0b" stroke-width="2.5" fill="none"/>
+    <polyline points="14,0 24,20 34,0 44,20 54,0" stroke="#0b0b0b" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+    <polyline points="24,20 34,66 44,20" stroke="#0b0b0b" stroke-width="2.5" fill="none" stroke-linejoin="round"/>
+  </g>
+  <text x="84" y="48" font-family="'Barlow Condensed','Oswald','Arial Narrow',Impact,sans-serif" font-weight="800" font-size="48" letter-spacing="1" fill="#ffffff">GEMS</text>
+  <text x="86" y="72" font-family="'Barlow Condensed','Oswald','Arial Narrow',sans-serif" font-weight="700" font-size="19" letter-spacing="7.2" fill="#ffd400">FITNESS</text>
+</svg>
